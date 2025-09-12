@@ -58,32 +58,36 @@ const Experience = () => {
 
   const work = [
     {
-      title: "Full Stack Developer",
-      company: "In the Sould",
+      title: t('experience.workItems.ioon.title'),
+      company: t('experience.workItems.ioon.company'),
+      image: "/ioon.png", // Asegúrate de usar el nombre correcto de tu archivo
+      startDate: "Junio 2025",
+      endDate: t('experience.present'),
+      location: "Madrid, España"
+    },
+    {
+      title: t('experience.workItems.sould.title'),
+      company: t('experience.workItems.sould.company'),
       image: "/sould.png",
       startDate: "Enero 2025",
-      endDate: t('experience.present')
+      endDate: t('experience.present'),
+      location: "Madrid, España"
     },
     {
-      title: "Administración y Gestión",
-      company: "Alvarez",
-      image: "/alvarez.png",
+      title: t('experience.workItems.terra.title'),
+      company: t('experience.workItems.terra.company'),
+      image: "/terra.png", // Asegúrate de usar el nombre correcto de tu archivo
       startDate: "Abril 2018",
-      endDate: "Julio 2023"
+      endDate: "Diciembre 2023",
+      location: "Madrid, España"
     },
     {
-      title: "Gestión y Protocolo",
-      company: "Vincci Hoteles",
+      title: t('experience.workItems.vincci.title'),
+      company: t('experience.workItems.vincci.company'),
       image: "/vincci.png",
       startDate: "Enero 2017",
-      endDate: "Marzo 2018"
-    },
-    {
-      title: "Propietario y Desarrollador",
-      company: "Zona Crepes",
-      image: "/crepe.jpeg",
-      startDate: "Junio 2014",
-      endDate: "Mayo 2017"
+      endDate: "Marzo 2018",
+      location: "Madrid, España"
     }
   ];
 
@@ -130,6 +134,7 @@ const Experience = () => {
             main={item.title}
             sub={item.company}
             date={`${item.startDate} - ${item.endDate}`}
+            location={item.location}
           />
         ))}
       </div>
@@ -141,6 +146,7 @@ const Experience = () => {
             main={item.title}
             sub={item.company}
             date={`${item.startDate} - ${item.endDate}`}
+            location={item.location}
           />
         ))}
       </div>

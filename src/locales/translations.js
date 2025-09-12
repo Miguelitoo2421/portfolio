@@ -33,6 +33,10 @@ export const translations = {
         marvelPlays: {
           title: "Marvel Plays",
           description: "Web with role management and Marvel theme."
+        },
+        terraProject: {
+          title: "Terra Project",
+          description: "Full Stack MERN application with modern architecture."
         }
       }
     },
@@ -41,6 +45,24 @@ export const translations = {
       education: "Education",
       work: "Work Experience",
       present: "Present",
+      workItems: {
+        ioon: {
+          title: "Backend Developer",
+          company: "Ioon Technologies"
+        },
+        sould: {
+          title: "Full Stack Developer",
+          company: "In the Sould"
+        },
+        terra: {
+          title: "Developer and Administration",
+          company: "Terra Líquida"
+        },
+        vincci: {
+          title: "Management and Protocol",
+          company: "Vincci Hotels"
+        }
+      },
       educationItems: {
         dam: {
           title: "Higher Degree in DAM",
@@ -120,6 +142,10 @@ export const translations = {
         marvelPlays: {
           title: "Marvel Plays",
           description: "Web con gestión de roles y temática Marvel."
+        },
+        terraProject: {
+          title: "Terra Project",
+          description: "Aplicación Full Stack MERN con arquitectura moderna."
         }
       }
     },
@@ -128,6 +154,24 @@ export const translations = {
       education: "Educación",
       work: "Experiencia Laboral",
       present: "Presente",
+      workItems: {
+        ioon: {
+          title: "Desarrollador Backend",
+          company: "Ioon Technologies"
+        },
+        sould: {
+          title: "Desarrollador Full Stack",
+          company: "In the Sould"
+        },
+        terra: {
+          title: "Desarrollador y Administración",
+          company: "Terra Líquida"
+        },
+        vincci: {
+          title: "Gestión y Protocolo",
+          company: "Vincci Hoteles"
+        }
+      },
       educationItems: {
         dam: {
           title: "Grado Superior en DAM",

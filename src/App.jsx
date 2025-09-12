@@ -8,21 +8,24 @@ import Experience from './components/Experience'
 import Contact from './components/Contact'
 import SocialIcons from './components/SocialIcons'
 import { LanguageProvider } from "./context/LanguageContext";
+import { LoaderProvider } from "./context/LoaderContext";
 
 function App() {
   return (
     <LanguageProvider>
-      <div className="app">
-        <Navbar />
-        <main>
-          <Hero />
-          <About />
-          <Projects />
-          <Experience />
-          <Contact />
-        </main>
-        <SocialIcons />
-      </div>
+      <LoaderProvider>
+        <div className="app">
+          <Navbar />
+          <main>
+            <Hero />
+            <About />
+            <Projects />
+            <Experience />
+            <Contact />
+          </main>
+          <SocialIcons />
+        </div>
+      </LoaderProvider>
     </LanguageProvider>
   )
 }

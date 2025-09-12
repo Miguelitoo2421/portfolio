@@ -1,8 +1,16 @@
 import { useLanguage } from "../context/LanguageContext";
+import { useLoader } from "../context/LoaderContext";
 import "./Projects.css";
 
 const Projects = () => {
   const { t } = useLanguage();
+  const { showLoader } = useLoader();
+
+  const handleProjectClick = (url) => {
+    showLoader(() => {
+      window.location.href = url;
+    });
+  };
   
   // Array de proyectos
   // Para agregar un nuevo proyecto:
@@ -16,6 +24,7 @@ const Projects = () => {
       title: t('projects.items.crazyFrog.title'),
       image: "/crazy_frog.png",
       description: t('projects.items.crazyFrog.description'),
+      url: "https://github.com/Miguelitoo2421/Crazy-Frog.git",
       technologies: [
         "/html.png",
         "/css.png",
@@ -28,6 +37,7 @@ const Projects = () => {
       title: t('projects.items.marvelPlays.title'),
       image: "/Marvel_plays.png",
       description: t('projects.items.marvelPlays.description'),
+      url: "https://github.com/Miguelitoo2421/MiguelP_TFG.git",
       technologies: [
         "/Tailwind.png",
         "/css.png",
@@ -38,19 +48,20 @@ const Projects = () => {
         "/git.png",
         "/javascript.png"
       ]
+    },
+    {
+      id: 3,
+      title: t('projects.items.terraProject.title'),
+      image: "/terra_fondo.png",
+      description: t('projects.items.terraProject.description'),
+      url: "https://adelinomagalhaes.com/es/",
+      technologies: [
+        "/mongodb.png",
+        "/Express.js.png",
+        "/react.png",
+        "/Node-js.png"
+      ]
     }
-    // Nuevo proyecto ejemplo:
-    // {
-    //   id: 3,
-    //   title: t('projects.items.nuevoProyecto.title'),
-    //   image: "/nuevo_proyecto.png",
-    //   description: t('projects.items.nuevoProyecto.description'),
-    //   technologies: [
-    //     "/tecnologia1.png",
-    //     "/tecnologia2.png",
-    //     // ... más tecnologías
-    //   ]
-    // }
   ];
 
   return (
@@ -58,7 +69,12 @@ const Projects = () => {
       <h2>{t('projects.title')}</h2>
       <div className="projects-container">
         {projects.map((project) => (
-          <div key={project.id} className="project-card">
+          <div 
+            key={project.id} 
+            className="project-card"
+            onClick={() => handleProjectClick(project.url)}
+            style={{ cursor: 'pointer' }}
+          >
             <div className="project-image">
               <img src={project.image} alt={project.title} />
             </div>
