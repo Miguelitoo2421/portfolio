@@ -37,13 +37,13 @@
 }
 
 .column-title {
-  text-align: left;
+  text-align: center;
   font-size: 1.5rem;
   color: #1a1a1a;
   margin-bottom: 2rem;
   display: flex;
   align-items: center;
-  justify-content: flex-start;
+  justify-content: center;
   gap: 0.5rem;
 }
 

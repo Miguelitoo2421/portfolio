@@ -62,9 +62,9 @@ export const translations = {
           title: "Developer and Administration",
           company: "Terra Líquida"
         },
-        vincci: {
-          title: "Management and Protocol",
-          company: "Vincci Hotels"
+        axians: {
+          title: "Network Technician N1",
+          company: "Axians"
         }
       },
       educationItems: {
@@ -174,9 +174,9 @@ export const translations = {
           title: "Desarrollador y Administración",
           company: "Terra Líquida"
         },
-        vincci: {
-          title: "Gestión y Protocolo",
-          company: "Vincci Hoteles"
+        axians: {
+          title: "Técnico en redes N1",
+          company: "Axians"
         }
       },
       educationItems: {

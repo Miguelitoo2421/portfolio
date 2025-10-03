@@ -60,9 +60,9 @@ const Experience = () => {
     {
       title: t('experience.workItems.ioon.title'),
       company: t('experience.workItems.ioon.company'),
-      image: "/ioon.png", // Asegúrate de usar el nombre correcto de tu archivo
+      image: "/ioon.png",
       startDate: "Junio 2025",
-      endDate: t('experience.present'),
+      endDate: "Julio 2025",
       location: "Madrid, España"
     },
     {
@@ -70,23 +70,23 @@ const Experience = () => {
       company: t('experience.workItems.sould.company'),
       image: "/sould.png",
       startDate: "Enero 2025",
-      endDate: t('experience.present'),
+      endDate: "Mayo 2025",
       location: "Madrid, España"
     },
     {
       title: t('experience.workItems.terra.title'),
       company: t('experience.workItems.terra.company'),
-      image: "/terra.png", // Asegúrate de usar el nombre correcto de tu archivo
+      image: "/terra.png",
       startDate: "Abril 2018",
       endDate: "Diciembre 2023",
       location: "Madrid, España"
     },
     {
-      title: t('experience.workItems.vincci.title'),
-      company: t('experience.workItems.vincci.company'),
-      image: "/vincci.png",
-      startDate: "Enero 2017",
-      endDate: "Marzo 2018",
+      title: t('experience.workItems.axians.title'),
+      company: t('experience.workItems.axians.company'),
+      image: "/axians.png",
+      startDate: "Octubre 2025",
+      endDate: t('experience.present'),
       location: "Madrid, España"
     }
   ];
