@@ -3,6 +3,7 @@ export const translations = {
     nav: {
       home: "Home",
       about: "About Me",
+      news: "News",
       projects: "Projects",
       experience: "Experience",
       contact: "Contact"
@@ -14,12 +15,15 @@ export const translations = {
     about: {
       title: "About Me",
       description: [
-        "I am a Higher Vocational Training student in Multiplatform Application Development. Throughout my training, I have combined academic learning with practical experiences, such as the Ironhack web development bootcamp, where I deepened my knowledge in JavaScript, Node.js, Express, and MongoDB, and the cybersecurity bootcamp at The Bridge, where I deepened my knowledge in ethical hacking and digital forensics.",
-        "I enjoy both backend and frontend, and I have professional experience in web development with Laravel, working with PHP, Blade, JavaScript, and Tailwind CSS. Additionally, I have a good command of Java, with which I have developed everything from desktop applications to structured backends, applying solid object-oriented programming principles.",
-        "I am familiar with agile methodologies such as Scrum, which I regularly apply to work in a team in an organized and efficient way."
+        "I started my journey in software development through web projects and intensive training, including a development bootcamp at Ironhack, where I worked with JavaScript, Node.js, Express, and MongoDB. Later, I specialized in cybersecurity at The Bridge, gaining experience in ethical hacking and forensic analysis.",
+        "I enjoy both backend and frontend development, with professional experience in Laravel (PHP, Blade, JavaScript, TailwindCSS) and strong proficiency in Java for desktop applications and object-oriented backends.",
+        "I am currently focusing my career path towards cybersecurity and networks, applying my development foundation along with agile methodologies such as Scrum to work in an organized and efficient manner."
       ],
       skills: "Skills",
       download: "Download CV"
+    },
+    news: {
+      title: "Latest News"
     },
     projects: {
       title: "Projects",
@@ -111,6 +115,7 @@ export const translations = {
     nav: {
       home: "Inicio",
       about: "Sobre mí",
+      news: "Novedades",
       projects: "Proyectos",
       experience: "Experiencia",
       contact: "Contacto"
@@ -122,13 +127,15 @@ export const translations = {
     about: {
       title: "Sobre Mí",
       description: [
-        "Soy estudiante de FP Superior en Desarrollo de Aplicaciones Multiplataforma. A lo largo de mi formación, he combinado el aprendizaje académico con experiencias prácticas, como el bootcamp de desarrollo web de Ironhack, donde profundicé en JavaScript, Node.js, Express y MongoDB y el bootcamp de ciberseguridad en The Bridge, donde profundicé en hacking ético y análisis forense.",
-        "",
-        "Disfruto tanto del backend como del frontend, y tengo experiencia profesional en desarrollo web con Laravel, trabajando con PHP, Blade, JavaScript y CSS taildwind. Además, tengo un buen dominio de Java, con el que he desarrollado desde aplicaciones de escritorio hasta backends estructurados, aplicando principios sólidos de programación orientada a objetos.",
-        "Estoy familiarizado con metodologías ágiles como Scrum, que aplico habitualmente para trabajar en equipo de forma organizada y eficiente. "
+        "Inicié mi camino en el desarrollo de software a través de proyectos web y formación intensiva, incluyendo un bootcamp de desarrollo en Ironhack, donde trabajé con JavaScript, Node.js, Express y MongoDB. Más adelante, me especialicé en ciberseguridad en The Bridge, adquiriendo experiencia en hacking ético y análisis forense.",
+        "Disfruto tanto del backend como del frontend, con experiencia profesional en Laravel (PHP, Blade, JavaScript, TailwindCSS) y un buen dominio de Java para aplicaciones de escritorio y backends orientados a objetos.",
+        "Actualmente enfoco mi trayectoria hacia la ciberseguridad y redes, aplicando mi base en desarrollo junto con metodologías ágiles como Scrum para trabajar de manera organizada y eficiente."
       ],
       skills: "Habilidades",
       download: "Descargar CV"
+    },
+    news: {
+      title: "Últimas Novedades"
     },
     projects: {
       title: "Proyectos",

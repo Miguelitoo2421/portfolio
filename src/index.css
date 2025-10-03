@@ -51,6 +51,8 @@ body {
 
 section {
   padding: var(--section-padding);
+  width: 100%;
+  margin: 0;
 }
 
 .container {
@@ -123,6 +125,15 @@ button:focus-visible {
   min-height: 100vh;
   width: 100%;
   background: var(--background-color);
+}
+
+/* Main sin efecto de caja - mantiene semántica HTML5 */
+main {
+  width: 100%;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  display: block;
 }
 
 .cv-button {

@@ -1,5 +1,6 @@
 import { useLanguage } from "../context/LanguageContext";
 import { FaEnvelope, FaCopy, FaPhone } from "react-icons/fa";
+import TechCarouselVertical from './TechCarouselVertical';
 import "./Contact.css";
 
 const Contact = () => {
@@ -42,6 +43,7 @@ const Contact = () => {
             </button>
           </div>
         </div>
+        <TechCarouselVertical />
       </div>
     </section>
   );

@@ -1,6 +1,7 @@
 import { FaCopy } from 'react-icons/fa'
 import { useLanguage } from "../context/LanguageContext";
 import TypewriterText from './TypewriterText';
+import AboutMePopup from './AboutMePopup';
 import './Hero.css'
 
 const Hero = () => {
@@ -14,12 +15,17 @@ const Hero = () => {
     <section id="hero" className="hero">
       <div className="hero-container">
         <div className="hero-content">
-          <div className="hero-image">
-            <img 
-              src="/placeholder-profile.jpg" 
-              alt="Miguel Angel Ponte Llabrés" 
-              style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 70%' }}
-            />
+          <div className="hero-image-wrapper">
+            <div className="hero-image">
+              <img 
+                src="/placeholder-profile.jpg" 
+                alt="Miguel Angel Ponte Llabrés" 
+                style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 70%' }}
+              />
+            </div>
+            <div className="about-me-button-wrapper">
+              <AboutMePopup />
+            </div>
           </div>
           <div className="hero-text">
             <h1>

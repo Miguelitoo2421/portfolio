@@ -1,0 +1,45 @@
+# .cursorrules
+rules:
+  # 📦 General
+  - Mantener el proyecto en React 18.2 con Vite 5.1.
+  - El código debe escribirse en **JavaScript con JSX**, no usar TypeScript a menos que se indique.
+  - Usar funciones de React con Hooks, no componentes de clase.
+  - Respetar ESLint configurado en el proyecto.
+
+  # 🎨 Estilo y UI
+  - Seguir un estilo consistente de indentación con 2 espacios.
+  - Los componentes deben ser **funcionales y reutilizables**.
+  - Usar `React Icons` para iconografía en lugar de SVGs incrustados.
+  - Mantener diseño responsive (usar flexbox o grid según corresponda).
+  - Animaciones y transiciones deben ser ligeras y fluidas, preferir CSS o librerías ya integradas.
+
+  # 🌐 Internacionalización
+  - El proyecto es **multiidioma (ES/EN)** mediante React Context API.
+  - Todas las cadenas de texto deben obtenerse de `src/locales/translations.js`.
+  - No se deben hardcodear textos visibles en los componentes.
+
+  # 🔧 Context y Estado
+  - Usar Context API para manejar estado global (ej. idioma, loaders).
+  - Evitar estados duplicados en distintos componentes.
+  - Seguir el patrón: `context/Provider.jsx` + hooks personalizados (`useLanguage`, `useLoader`).
+
+  # 📂 Estructura del Proyecto
+  - Mantener componentes en `src/components/` organizados por carpeta.
+  - No colocar assets dentro de `src/`, todos deben ir en `/public`.
+  - Archivos principales: `App.jsx` (layout general) y `main.jsx` (entrypoint).
+
+  # 🚀 Navegación
+  - La navegación debe implementarse con `react-scroll` para scroll suave entre secciones.
+  - No usar react-router ni librerías de routing, ya que es una SPA de una sola página.
+
+  # 📄 Despliegue
+  - Todo cambio debe mantener compatibilidad con GitHub Pages.
+  - El archivo `public/CNAME` no debe eliminarse.
+  - No modificar el workflow de GitHub Actions salvo necesidad explícita.
+
+  # 🛠️ Buenas prácticas
+  - Dividir componentes grandes en subcomponentes.
+  - Documentar componentes con comentarios en español.
+  - Evitar dependencias externas innecesarias.
+  - No usar `any` o tipos implícitos (aunque el proyecto esté en JS, ser explícito en props).
+  - Usar `prop-types` para validar props cuando sea útil.

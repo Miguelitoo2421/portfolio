@@ -1,0 +1,149 @@
+.about-me-popup-container {
+  position: relative;
+  z-index: 2000;
+}
+
+.about-me-button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  position: relative;
+  box-shadow: 0 0 20px rgba(102, 126, 234, 0.5);
+  animation: glow 2s ease-in-out infinite;
+}
+
+.about-me-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 30px rgba(102, 126, 234, 0.8);
+}
+
+.about-me-icon {
+  font-size: 1.5rem;
+  color: white;
+}
+
+/* Animación de iluminación sincronizada con la imagen del hero - 2s igual que shadow-flash */
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 
+      0 0 20px rgba(102, 126, 234, 0.5),
+      0 0 40px rgba(102, 126, 234, 0.3),
+      0 0 60px rgba(102, 126, 234, 0.2);
+  }
+  50% {
+    box-shadow: 
+      0 0 30px rgba(102, 126, 234, 0.8),
+      0 0 60px rgba(102, 126, 234, 0.5),
+      0 0 90px rgba(102, 126, 234, 0.3);
+  }
+}
+
+.about-me-panel {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 500px;
+  max-width: 90vw;
+  max-height: 80vh;
+  background: linear-gradient(135deg, rgba(26, 26, 26, 0.95) 0%, rgba(45, 45, 45, 0.95) 100%);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 
+    0 10px 40px rgba(0, 0, 0, 0.7),
+    0 0 20px rgba(102, 126, 234, 0.4);
+  animation: fadeSlideDown 0.3s ease-out;
+  z-index: 9999;
+  border: 1px solid rgba(102, 126, 234, 0.5);
+}
+
+/* Flechita eliminada para el diseño centrado */
+
+.about-me-panel h3 {
+  color: #667eea;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.about-me-content {
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 0.5rem;
+}
+
+.about-me-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.about-me-content::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 3px;
+}
+
+.about-me-content::-webkit-scrollbar-thumb {
+  background: rgba(102, 126, 234, 0.5);
+  border-radius: 3px;
+}
+
+.about-me-content::-webkit-scrollbar-thumb:hover {
+  background: rgba(102, 126, 234, 0.7);
+}
+
+.about-me-content p {
+  color: #e0e0e0;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  text-align: justify;
+  font-size: 0.95rem;
+}
+
+.about-me-content p:last-child {
+  margin-bottom: 0;
+}
+
+@keyframes fadeSlideDown {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-me-panel {
+    width: 90vw;
+    max-height: 70vh;
+    padding: 1.5rem;
+  }
+
+  .about-me-button {
+    width: 45px;
+    height: 45px;
+  }
+
+  .about-me-icon {
+    font-size: 1.3rem;
+  }
+
+  .about-me-panel h3 {
+    font-size: 1.1rem;
+  }
+
+  .about-me-content p {
+    font-size: 0.9rem;
+  }
+}
+

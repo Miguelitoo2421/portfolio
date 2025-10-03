@@ -55,8 +55,8 @@ const Navbar = () => {
             <li className="nav-item">
               <div className="contenedor-boton">
                 <span className="fondo-negro"></span>
-                <Link to="about" smooth={true} duration={500} className="boton" onClick={closeMenu}>
-                  {t('nav.about')}
+                <Link to="news" smooth={true} duration={500} className="boton" onClick={closeMenu}>
+                  {t('nav.news')}
                 </Link>
               </div>
             </li>

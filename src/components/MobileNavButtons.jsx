@@ -7,7 +7,7 @@ const MobileNavButtons = ({ closeMenu }) => {
 
   const navItems = [
     { to: "hero", icon: "home", label: t('nav.home') },
-    { to: "about", icon: "person", label: t('nav.about') },
+    { to: "news", icon: "newspaper", label: t('nav.news') },
     { to: "projects", icon: "work", label: t('nav.projects') },
     { to: "experience", icon: "business_center", label: t('nav.experience') },
     { to: "contact", icon: "mail", label: t('nav.contact') }
